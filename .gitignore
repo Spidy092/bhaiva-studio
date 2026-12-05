@@ -1,0 +1,16 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.openai/
+private-pilot/
+*.pdf
+*.dxf
+*.dwg
+*.glb
+!public/samples/*.pdf
+!public/samples/*.dxf

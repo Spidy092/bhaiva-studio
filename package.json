@@ -1,0 +1,28 @@
+{
+  "name": "bhaiva-studio",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "test": "node --check src/app.js && node --test",
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "start": "node server.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "dxf-parser": "^1.1.2",
+    "jspdf": "^4.2.1",
+    "pdfjs-dist": "^4.10.38",
+    "three": "^0.184.0"
+  },
+  "devDependencies": {
+    "vite": "^8.4.1"
+  }
+}

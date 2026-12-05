@@ -1,0 +1,503 @@
+{
+  "schema": 1,
+  "id": "39ec20b6-49c6-4002-acce-d7f26f2b5871",
+  "name": "Courtyard House",
+  "rev": 1,
+  "updatedAt": "2026-12-03T19:31:28.427Z",
+  "approval": null,
+  "lastApproval": null,
+  "history": [],
+  "audit": [],
+  "source": {
+    "name": "Built-in synthetic fixture",
+    "type": "demo",
+    "guides": [],
+    "warnings": []
+  },
+  "calibration": {
+    "factor": 1,
+    "reference": 9,
+    "second": 7,
+    "verified": true,
+    "method": "Synthetic fixture"
+  },
+  "confirmation": true,
+  "units": "m",
+  "front": "South",
+  "levels": [
+    {
+      "id": "d1b15787-bfcf-462a-88e8-727dd201b7fe",
+      "name": "Ground floor",
+      "z": 0,
+      "height": 2.85,
+      "slab": 0.19
+    }
+  ],
+  "walls": [
+    {
+      "id": "92cc297a-5453-471d-af09-ce304ff49d3d",
+      "level": "d1b15787-bfcf-462a-88e8-727dd201b7fe",
+      "a": {
+        "x": 0,
+        "y": 0
+      },
+      "b": {
+        "x": 4.7,
+        "y": 0
+      },
+      "thickness": 0.24,
+      "color": null
+    },
+    {
+      "id": "8b8bb0c3-8043-4acb-8082-02c2ade374ec",
+      "level": "d1b15787-bfcf-462a-88e8-727dd201b7fe",
+      "a": {
+        "x": 4.7,
+        "y": 0
+      },
+      "b": {
+        "x": 9,
+        "y": 0
+      },
+      "thickness": 0.24,
+      "color": null
+    },
+    {
+      "id": "10d1ca75-45f4-44d1-81c1-4fff74de21c5",
+      "level": "d1b15787-bfcf-462a-88e8-727dd201b7fe",
+      "a": {
+        "x": 9,
+        "y": 0
+      },
+      "b": {
+        "x": 9,
+        "y": 3.4
+      },
+      "thickness": 0.24,
+      "color": null
+    },
+    {
+      "id": "74b69051-2dab-476b-95a0-2f25cbf8d33c",
+      "level": "d1b15787-bfcf-462a-88e8-727dd201b7fe",
+      "a": {
+        "x": 9,
+        "y": 3.4
+      },
+      "b": {
+        "x": 9,
+        "y": 7
+      },
+      "thickness": 0.24,
+      "color": null
+    },
+    {
+      "id": "704a3e89-299c-453e-a0c5-9aa32ca2502f",
+      "level": "d1b15787-bfcf-462a-88e8-727dd201b7fe",
+      "a": {
+        "x": 9,
+        "y": 7
+      },
+      "b": {
+        "x": 4.7,
+        "y": 7
+      },
+      "thickness": 0.24,
+      "color": null
+    },
+    {
+      "id": "34870e85-de11-453c-b189-46c545df2fc3",
+      "level": "d1b15787-bfcf-462a-88e8-727dd201b7fe",
+      "a": {
+        "x": 4.7,
+        "y": 7
+      },
+      "b": {
+        "x": 0,
+        "y": 7
+      },
+      "thickness": 0.24,
+      "color": null
+    },
+    {
+      "id": "af523565-fc7e-4dc7-ade9-44d9be3e8b0b",
+      "level": "d1b15787-bfcf-462a-88e8-727dd201b7fe",
+      "a": {
+        "x": 0,
+        "y": 7
+      },
+      "b": {
+        "x": 0,
+        "y": 3.4
+      },
+      "thickness": 0.24,
+      "color": null
+    },
+    {
+      "id": "a9f2db9b-c941-4731-b599-dfd1856f421e",
+      "level": "d1b15787-bfcf-462a-88e8-727dd201b7fe",
+      "a": {
+        "x": 0,
+        "y": 3.4
+      },
+      "b": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 0.24,
+      "color": null
+    },
+    {
+      "id": "26b36974-d2c8-4be7-afba-5b8a1b6cefae",
+      "level": "d1b15787-bfcf-462a-88e8-727dd201b7fe",
+      "a": {
+        "x": 4.7,
+        "y": 0
+      },
+      "b": {
+        "x": 4.7,
+        "y": 7
+      },
+      "thickness": 0.13,
+      "color": null
+    },
+    {
+      "id": "2b13ba18-6590-4856-8ece-9eed64d77007",
+      "level": "d1b15787-bfcf-462a-88e8-727dd201b7fe",
+      "a": {
+        "x": 0,
+        "y": 3.4
+      },
+      "b": {
+        "x": 9,
+        "y": 3.4
+      },
+      "thickness": 0.13,
+      "color": null
+    }
+  ],
+  "openings": [
+    {
+      "id": "a3e85a1e-47b1-4961-9313-ef9d433031b2",
+      "wall": "a9f2db9b-c941-4731-b599-dfd1856f421e",
+      "kind": "door",
+      "offset": 1.3,
+      "width": 1,
+      "height": 2.1,
+      "sill": 0,
+      "swing": "in"
+    },
+    {
+      "id": "3728655c-c393-43eb-b401-6f210ed79192",
+      "wall": "92cc297a-5453-471d-af09-ce304ff49d3d",
+      "kind": "window",
+      "offset": 2.55,
+      "width": 1.5,
+      "height": 1.25,
+      "sill": 0.85,
+      "swing": "in"
+    },
+    {
+      "id": "91523909-5586-4a42-9d9d-4815c0a71e12",
+      "wall": "8b8bb0c3-8043-4acb-8082-02c2ade374ec",
+      "kind": "window",
+      "offset": 2.2,
+      "width": 1.45,
+      "height": 1.2,
+      "sill": 0.9,
+      "swing": "in"
+    },
+    {
+      "id": "62c528da-b292-49f7-b579-c837f9961fdd",
+      "wall": "74b69051-2dab-476b-95a0-2f25cbf8d33c",
+      "kind": "window",
+      "offset": 1.8,
+      "width": 1.55,
+      "height": 1.2,
+      "sill": 0.9,
+      "swing": "in"
+    },
+    {
+      "id": "c3de1ea0-8e1a-47e5-ac47-452e7840ba59",
+      "wall": "34870e85-de11-453c-b189-46c545df2fc3",
+      "kind": "window",
+      "offset": 2.02,
+      "width": 1.65,
+      "height": 1.2,
+      "sill": 0.9,
+      "swing": "in"
+    },
+    {
+      "id": "c8237342-f046-43df-9414-cc8fcbe6122a",
+      "wall": "26b36974-d2c8-4be7-afba-5b8a1b6cefae",
+      "kind": "door",
+      "offset": 1.75,
+      "width": 0.9,
+      "height": 2.1,
+      "sill": 0,
+      "swing": "in"
+    },
+    {
+      "id": "9e0f24f6-71c3-436b-b29f-df9f91deb1b4",
+      "wall": "26b36974-d2c8-4be7-afba-5b8a1b6cefae",
+      "kind": "door",
+      "offset": 5.1,
+      "width": 0.9,
+      "height": 2.1,
+      "sill": 0,
+      "swing": "in"
+    },
+    {
+      "id": "47412af5-867f-49bf-8e8b-8025b84c8172",
+      "wall": "2b13ba18-6590-4856-8ece-9eed64d77007",
+      "kind": "door",
+      "offset": 2.7,
+      "width": 1,
+      "height": 2.1,
+      "sill": 0,
+      "swing": "in"
+    },
+    {
+      "id": "45df1940-d820-42d6-82bf-2391df5311fc",
+      "wall": "2b13ba18-6590-4856-8ece-9eed64d77007",
+      "kind": "door",
+      "offset": 6.5,
+      "width": 0.9,
+      "height": 2.1,
+      "sill": 0,
+      "swing": "in"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "687ef428-35de-44e6-8b26-bb08facd1b6d",
+      "name": "Living",
+      "type": "Living",
+      "level": "d1b15787-bfcf-462a-88e8-727dd201b7fe",
+      "polygon": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 4.7,
+          "y": 0
+        },
+        {
+          "x": 4.7,
+          "y": 3.4
+        },
+        {
+          "x": 0,
+          "y": 3.4
+        }
+      ],
+      "color": null
+    },
+    {
+      "id": "a3921fa7-bde1-454e-a59f-94594126c539",
+      "name": "Dining",
+      "type": "Dining",
+      "level": "d1b15787-bfcf-462a-88e8-727dd201b7fe",
+      "polygon": [
+        {
+          "x": 4.7,
+          "y": 0
+        },
+        {
+          "x": 9,
+          "y": 0
+        },
+        {
+          "x": 9,
+          "y": 3.4
+        },
+        {
+          "x": 4.7,
+          "y": 3.4
+        }
+      ],
+      "color": null
+    },
+    {
+      "id": "0d5fc5e0-5095-40d3-b9d8-b5654a420d65",
+      "name": "Bedroom",
+      "type": "Bedroom",
+      "level": "d1b15787-bfcf-462a-88e8-727dd201b7fe",
+      "polygon": [
+        {
+          "x": 0,
+          "y": 3.4
+        },
+        {
+          "x": 4.7,
+          "y": 3.4
+        },
+        {
+          "x": 4.7,
+          "y": 7
+        },
+        {
+          "x": 0,
+          "y": 7
+        }
+      ],
+      "color": null
+    },
+    {
+      "id": "baf25d7b-89e0-445e-baf0-332177b7ebb0",
+      "name": "Kitchen",
+      "type": "Kitchen",
+      "level": "d1b15787-bfcf-462a-88e8-727dd201b7fe",
+      "polygon": [
+        {
+          "x": 4.7,
+          "y": 3.4
+        },
+        {
+          "x": 9,
+          "y": 3.4
+        },
+        {
+          "x": 9,
+          "y": 7
+        },
+        {
+          "x": 4.7,
+          "y": 7
+        }
+      ],
+      "color": null
+    }
+  ],
+  "furniture": [
+    {
+      "sku": "sofa",
+      "name": "Three-seat sofa",
+      "w": 2.1,
+      "d": 0.88,
+      "h": 0.84,
+      "color": "#54736d",
+      "id": "a357d3aa-a771-4bec-9e16-1f0087aa211d",
+      "level": "d1b15787-bfcf-462a-88e8-727dd201b7fe",
+      "x": 2.4200000000000004,
+      "y": 0.66,
+      "angle": 0
+    },
+    {
+      "sku": "diwan",
+      "name": "Diwan",
+      "w": 1.8,
+      "d": 0.75,
+      "h": 0.55,
+      "color": "#b47759",
+      "id": "670d2202-71c7-425c-ac68-d0e1a6956d39",
+      "level": "d1b15787-bfcf-462a-88e8-727dd201b7fe",
+      "x": 2.4200000000000004,
+      "y": 1.76,
+      "angle": 0
+    },
+    {
+      "sku": "table",
+      "name": "Dining table",
+      "w": 1.55,
+      "d": 0.84,
+      "h": 0.75,
+      "color": "#9e6f4b",
+      "id": "737f9344-c29f-42ae-8c48-c83ca34ad23f",
+      "level": "d1b15787-bfcf-462a-88e8-727dd201b7fe",
+      "x": 6.899999999999998,
+      "y": 1.76,
+      "angle": 0
+    },
+    {
+      "sku": "chair",
+      "name": "Dining chair",
+      "w": 0.46,
+      "d": 0.51,
+      "h": 0.82,
+      "color": "#c08761",
+      "id": "eb4769b1-2027-4bd0-97f5-1f13e276d117",
+      "level": "d1b15787-bfcf-462a-88e8-727dd201b7fe",
+      "x": 6.899999999999998,
+      "y": 0.88,
+      "angle": 0
+    },
+    {
+      "sku": "chair",
+      "name": "Dining chair",
+      "w": 0.46,
+      "d": 0.51,
+      "h": 0.82,
+      "color": "#c08761",
+      "id": "7160adb3-a664-495e-ba6b-d675e550e6eb",
+      "level": "d1b15787-bfcf-462a-88e8-727dd201b7fe",
+      "x": 6.239999999999998,
+      "y": 0.88,
+      "angle": 0
+    },
+    {
+      "sku": "bed",
+      "name": "Double bed",
+      "w": 1.55,
+      "d": 2.02,
+      "h": 0.66,
+      "color": "#ae8d69",
+      "id": "480646de-720b-401f-9a9b-7cc5b0a174cc",
+      "level": "d1b15787-bfcf-462a-88e8-727dd201b7fe",
+      "x": 2.4200000000000004,
+      "y": 6.039999999999998,
+      "angle": 90
+    },
+    {
+      "sku": "wardrobe",
+      "name": "Wardrobe",
+      "w": 1.25,
+      "d": 0.62,
+      "h": 2.15,
+      "color": "#9c765d",
+      "id": "4a33dd30-a3eb-467c-a88a-3f83663d7c42",
+      "level": "d1b15787-bfcf-462a-88e8-727dd201b7fe",
+      "x": 1.32,
+      "y": 3.8400000000000003,
+      "angle": 0
+    },
+    {
+      "sku": "counter",
+      "name": "Kitchen counter",
+      "w": 1.8,
+      "d": 0.65,
+      "h": 0.9,
+      "color": "#7e9891",
+      "id": "cf68ce35-b4d9-4124-b08a-46354b66eb11",
+      "level": "d1b15787-bfcf-462a-88e8-727dd201b7fe",
+      "x": 6.899999999999998,
+      "y": 6.479999999999998,
+      "angle": 0
+    }
+  ],
+  "stairs": [],
+  "paths": [
+    {
+      "id": "762766a8-9634-49fb-92df-831be3161dd4",
+      "level": "d1b15787-bfcf-462a-88e8-727dd201b7fe",
+      "x": 1,
+      "y": 2.7
+    },
+    {
+      "id": "4dae8265-dde1-428e-970f-058503644534",
+      "level": "d1b15787-bfcf-462a-88e8-727dd201b7fe",
+      "x": 3.9,
+      "y": 2.7
+    }
+  ],
+  "facade": {
+    "style": "Linen",
+    "parapet": 0.34,
+    "roof": 0,
+    "porch": 0.72,
+    "balcony": 0,
+    "screen": true
+  },
+  "rateCards": {},
+  "waste": 0
+}

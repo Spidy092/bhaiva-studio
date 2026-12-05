@@ -14,3 +14,7 @@ private-pilot/
 *.glb
 !public/samples/*.pdf
 !public/samples/*.dxf
+data/
+*.log
+*.bhaiva.json
+!public/samples/*.bhaiva.json
